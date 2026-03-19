@@ -17,26 +17,18 @@ The project was migrated from a Capacitor-based stack to **React Native Expo** u
 
 ---
 
-## 2. Sensitive Credentials & Identity
+## 2. Configuration & Setup
+
+To use this project, you must set up your own Firebase and Google Cloud projects.
 
 ### 🆔 App Identity
-- **App Name:** AuthTest
-- **Bundle Identifier:** `com.officialvishwateja.authtest`
+- **Bundle Identifier:** `com.officialvishwateja.authtest` (Change as needed)
 
-### 🔥 Firebase Web Configuration
-Used in `authConfig.ts` for secondary authentication/persistence:
-```typescript
-{
-  apiKey: "AIzaSyA3vUX0D-t_HJRtG2KzVdYS0iJ5dSy0R-g",
-  authDomain: "officialvishwatejaweb.firebaseapp.com",
-  projectId: "officialvishwatejaweb",
-  appId: "1:80396166731:web:0b20b94f9261db1faa4fce"
-}
-```
+### 🔥 Firebase Configuration
+Update `authConfig.ts` with your own credentials from the Firebase Console.
 
 ### 🔑 Google Auth Configuration
-- **iOS Client ID:** `80396166731-52098b4toe8ulk1spgfr9soa0e87n4k1.apps.googleusercontent.com`
-- **iOS URL Scheme (app.json):** `com.googleusercontent.apps.80396166731-52098b4toe8ulk1spgfr9soa0e87n4k1`
+Update `authConfig.ts` and `app.json` with your own **iOS Client ID** and **Reversed Client ID (URL Scheme)**.
 
 ---
 

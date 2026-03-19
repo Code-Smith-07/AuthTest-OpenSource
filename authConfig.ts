@@ -4,10 +4,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { GoogleSignin } from '@react-native-google-signin/google-signin';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyA3vUX0D-t_HJRtG2KzVdYS0iJ5dSy0R-g",
-  authDomain: "officialvishwatejaweb.firebaseapp.com",
-  projectId: "officialvishwatejaweb",
-  appId: "1:80396166731:web:0b20b94f9261db1faa4fce"
+  apiKey: "YOUR_FIREBASE_API_KEY",
+  authDomain: "YOUR_FIREBASE_AUTH_DOMAIN",
+  projectId: "YOUR_FIREBASE_PROJECT_ID",
+  appId: "YOUR_FIREBASE_APP_ID"
 };
 
 const app = initializeApp(firebaseConfig);
@@ -16,5 +16,5 @@ export const auth = initializeAuth(app, {
 });
 
 GoogleSignin.configure({
-  iosClientId: "80396166731-52098b4toe8ulk1spgfr9soa0e87n4k1.apps.googleusercontent.com"
+  iosClientId: "YOUR_GOOGLE_IOS_CLIENT_ID"
 });
