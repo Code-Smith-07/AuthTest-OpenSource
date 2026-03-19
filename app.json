@@ -1,29 +1,19 @@
 {
   "expo": {
-    "name": "AuthTestExpo",
-    "slug": "AuthTestExpo",
+    "name": "AuthTest",
+    "slug": "authtest-expo",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
+      "bundleIdentifier": "com.officialvishwateja.authtest",
       "supportsTablet": true
     },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.80396166731-52098b4toe8ulk1spgfr9soa0e87n4k1"
+        }
+      ]
+    ]
   }
 }
